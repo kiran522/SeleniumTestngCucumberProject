@@ -17,5 +17,7 @@ Feature: Registration the PracticeQabrains Website
 
 
     Examples:
-      | name      | country | AccountType | EmailId               | password  | ConfirmPassword | TEXT             |
-      | Sumit das | India   | Student     | qa_testers@qabrains.com | Password123 | Password123       | Login Successful |
+      | name       | country | AccountType | EmailId                 | password    | ConfirmPassword | TEXT             |
+      | Sumit das  | India   | Student     | qa_testers@qabrains.com | Password123 | Password123     | Login Successful |
+      | Sumit Sahu | Japan   | Student     | qa_testers@qabrains.com | Password123 | Password123     | Login Successful |
+
